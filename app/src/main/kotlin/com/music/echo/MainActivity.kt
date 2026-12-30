@@ -2027,6 +2027,9 @@ class MainActivity : ComponentActivity() {
                             ) ||
                             glassEffectConfig.isEnabledFor(
                               echo.music.iad1tya.ui.component.GlassComponent.PLAYER,
+                            ) ||
+                            glassEffectConfig.isEnabledFor(
+                              echo.music.iad1tya.ui.component.GlassComponent.SURFACE,
                             )
                         ) {
                           Modifier.layerBackdrop(appBackdrop)

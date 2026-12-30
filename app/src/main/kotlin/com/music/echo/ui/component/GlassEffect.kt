@@ -56,6 +56,7 @@ data class GlassEffectConfig(
         GlassComponent.PLAYER -> playerEnabled
         GlassComponent.MINI_PLAYER -> miniPlayerEnabled
         GlassComponent.NAV_BAR -> navBarEnabled
+        GlassComponent.SURFACE -> true
       }
 }
 
@@ -64,6 +65,7 @@ enum class GlassComponent {
   PLAYER,
   MINI_PLAYER,
   NAV_BAR,
+  SURFACE,
 }
 
 /**
